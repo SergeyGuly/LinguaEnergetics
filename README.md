@@ -1,3 +1,6 @@
+> **LinguaEnergetics** explores language as an energetic economy, where cognitive cost and global pressures guide linguistic evolution.
+
+
 # LinguaEnergetics  
 
 **Initial memo defining LinguaEnergetics — a proposed field at the intersection of linguistics, cognitive science, and evolutionary anthropology.**  
