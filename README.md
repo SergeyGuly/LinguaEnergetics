@@ -3,7 +3,7 @@
 
 # LinguaEnergetics  
 
-**Initial memo defining LinguaEnergetics — a proposed field at the intersection of linguistics, cognitive science, and evolutionary anthropology.**  
+
 
 ## LinguaEnergetics: Cognitive Energy Economy of Language under Evolutionary and Globalization Pressure  
 
